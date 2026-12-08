@@ -1,40 +1,33 @@
 {
   "id": "skill-comparison",
-  "title": "Pitch Deck Claude Skills",
-  "badge": "Illustrative Oria workflow · synthetic pilot",
-  "left_title": "Claude skills on local files",
-  "left_tag": "Outline and evidence review",
-  "prompt": "Outline the pitch from founder facts and check the draft traction and forecast claims.",
-  "left_blocks": [
-    {"type": "skill", "name": "investor-deck-outline"},
-    {"type": "code", "text": "Sections with cited facts: 4/10. Claims to review: 2."},
-    {"type": "skill", "name": "pitch-claim-audit"},
-    {"type": "code", "text": "Claims reviewed: 4. Flagged: 2. Forecasts: 2."},
-    {"type": "rows", "items": [
-      {"text": "T02 · Traction", "right": "Missing reporting period"},
-      {"text": "F02 · Forecast", "right": "Missing forecast assumptions"}
-    ]}
-  ],
-  "left_footer": "Markdown outputs from the example JSON files.",
-  "right_title": "Oria connector for Claude or ChatGPT",
+  "right_title": "Oria connector",
   "right_kind": "documented",
-  "right_source": "Reviewed freight venture pitch",
-  "right_steps": ["Supply the outline", "Review the slide", "Export to PowerPoint"],
-  "right_slide": {
-    "kicker": "PILOT TRACTION",
-    "title": "Four depots scheduled 240 appointments",
-    "rows": [
-      {"label": "Participating depots", "value": "4"},
-      {"label": "Reporting period", "value": "May 2026"},
-      {"label": "Source", "value": "Synthetic pilot ledger"}
-    ]
-  },
-  "right_output": "Editable PowerPoint export",
-  "right_footer": "Illustration of the separately installed Oria connector.",
-  "social": {
-    "headline": "Pitch Deck Claude Skills",
-    "sub": "Build an investor outline and check the sources behind pitch claims.",
-    "chips": ["investor-deck-outline", "pitch-claim-audit"],
-    "foot": "Open source · MIT · oria.one"
+  "story": {
+    "headline": ["Pitch deck"],
+    "description": "Build an investor outline from founder facts and review the evidence behind draft claims.",
+    "result": {
+      "label": "Claude pitch claim audit",
+      "value": "2 of 4 claims flagged",
+      "detail": "The proposed 30% time saving lacks a source and reporting period."
+    },
+    "draft": {
+      "label": "Draft traction slide",
+      "headline": "Traction and growth",
+      "rows": [["Participating depots", "4"], ["Appointments in May 2026", "240"]],
+      "note": "Flagged draft claim: “Scheduling time fell 30%.”",
+      "highlight": true
+    },
+    "slide": {
+      "eyebrow": "Freight scheduling / Pilot traction",
+      "headline": "Four depots used the pilot calendar",
+      "exhibit": {
+        "type": "metric",
+        "value": "240",
+        "label": "scheduled appointments",
+        "details": [["Participating depots", "4"], ["Reporting period", "May 2026"]]
+      },
+      "note": "Source: synthetic pilot ledger. The example contains no timed study."
+    },
+    "flow": ["Outline the investor deck", "Review traction and projections", "Export editable PowerPoint with Oria"]
   }
 }

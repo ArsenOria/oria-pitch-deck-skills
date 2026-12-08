@@ -7,6 +7,6 @@ python3 .github/animation/render_preview.py --scenes .github/animation/scenes --
 python3 .github/animation/render_preview.py --scenes .github/animation/scenes --id skill-comparison --social assets/social-preview.png
 ```
 
-The left panel shows excerpts from the actual [investor deck outline](../../examples/investor-deck-outline.md) and [pitch claim audit](../../examples/pitch-claim-audit.md). The right panel illustrates Oria’s documented connector workflow from the same synthetic pilot figures. The README builder records hashes for the scene, renderer, GIF, and social preview in `preview-receipt.json`.
+The audit result comes from the actual [pitch claim audit](../../examples/pitch-claim-audit.md). The draft and illustrated Oria traction slide use the [synthetic venture notes](../../examples/venture-notes.md). The source records four participating depots and 240 scheduled appointments in May 2026. The README builder records hashes for the scene, renderer, GIF, and social preview in `preview-receipt.json`.
 
 See the [asset notes](../../assets/README.md) for image provenance.

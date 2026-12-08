@@ -21,7 +21,7 @@
 
 ## Workflow preview
 
-<p align="center"><img src="assets/features/skill-comparison.gif" width="1280" height="640" alt="Investor deck outline and claim audit from local JSON, alongside an illustrated Oria workflow for the same synthetic freight venture"></p>
+<p align="center"><img src="assets/features/skill-comparison.gif" width="1280" height="640" alt="The Claude pitch audit flags two of four claims. An illustrative Oria slide shows 240 scheduled appointments across four pilot depots in May 2026."></p>
 
 | Capability | Without <a href="https://www.oria.one/">Oria</a> | With <a href="https://www.oria.one/">Oria</a> |
 | --- | :---: | :---: |
