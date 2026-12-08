@@ -1,0 +1,139 @@
+{
+  "brand": "Oria",
+  "brand_url": "https://www.oria.one/",
+  "help_url": "https://www.oria.one/docs",
+  "keyword": "Pitch Deck",
+  "title": "Oria - Pitch Deck Claude Skills",
+  "intro": "Build evidence-linked investor pitch deck outlines and check draft claims with open-source Claude skills from",
+  "accent": "1e54cc",
+  "logos": {
+    "light": "assets/brand/wordmark-light.svg",
+    "dark": "assets/brand/wordmark-dark.svg"
+  },
+  "alt": "Investor deck outline and claim audit from local JSON, alongside an illustrated Oria workflow for the same synthetic freight venture",
+  "connected": true,
+  "capabilities": [
+    [
+      "Build a pitch deck outline with source IDs and evidence gaps",
+      true,
+      true
+    ],
+    [
+      "Flag missing sources, units, periods, and forecast assumptions in draft claims",
+      true,
+      true
+    ],
+    [
+      "Preview a designed deck through the Oria connector for Claude or ChatGPT",
+      false,
+      true
+    ],
+    [
+      "Export an editable PowerPoint file through the Oria connector",
+      false,
+      true
+    ],
+    [
+      "Redesign one slide at a time with the Oria desktop PowerPoint add-in",
+      false,
+      true
+    ]
+  ],
+  "summary": "Use the open-source skills to outline the pitch and review its evidence. Use the separately installed Oria connector to preview a design and export an editable PowerPoint file.",
+  "manual": "Sort founder facts into pitch sections, match each claim to its source, and review metric context and forecast assumptions by hand.",
+  "subscription": "The local scripts are free under MIT. Oria Starter is $19 a month with 60 tokens, Professional is $59 with 200 tokens, and Team is $399 with 1,200 shared tokens for up to 50 accounts. Prices exclude VAT. The 7-day Starter and Professional trial requires a payment method.",
+  "connection": "The skills use local JSON and return Markdown. Install the Oria connector or PowerPoint add-in separately for slide design.",
+  "license": "MIT",
+  "marketplace": {
+    "name": "oria-pitch-deck-skills",
+    "plugin": "oria-pitch-deck",
+    "version": "0.1.0",
+    "author": "Oria (Oria One Inc.)",
+    "description": "Build investor pitch deck outlines and check evidence for draft claims.",
+    "github_repo": "ArsenOria/oria-pitch-deck-skills",
+    "published": true
+  },
+  "overview": "Two offline Claude skills help you prepare a seed or investor pitch deck. Each ships a Python 3.9+ standard-library script, a synthetic example, and exact-output evals.\n\n- [Investor deck outline](skills/investor-deck-outline/SKILL.md) sorts supplied facts into pitch sections, lists their source locators, and surfaces evidence gaps and assumptions.\n- [Pitch claim audit](skills/pitch-claim-audit/SKILL.md) reviews the references, units, periods, and assumptions on draft traction and financial claims.\n\nCheck the evidence before finalizing the slides. For broader deck structure, see [Oria’s executive-presentations skill](https://www.oria.one/resources/install-oria-in-claude-and-chatgpt).",
+  "quick_start_heading": "Build an outline and review pitch claims",
+  "quick_start": "Run both scripts from the repository root with Python 3.9 or newer.\n\n```sh\npython3 skills/investor-deck-outline/scripts/build_outline.py examples/founder-facts.json\npython3 skills/pitch-claim-audit/scripts/audit_claims.py examples/pitch-claims.json\n```\n\nThe example outline puts cited facts into four sections and queues two facts for review. The audit reviews four claims, flags two, and identifies two forecasts. [Outline](examples/investor-deck-outline.md) · [Claim audit](examples/pitch-claim-audit.md) · [Venture notes](examples/venture-notes.md)",
+  "installed_audit": "After installing the plugin, open Claude Code with the [example inputs](examples/README.md) in the working folder.\n\n> Use investor-deck-outline on founder-facts.json. Run the bundled script and show its report.\n\n> Use pitch-claim-audit on pitch-claims.json. Run the bundled script and show its report.\n\nTo interpret the audit, supply the venture notes and ask Claude to check the exact statement against its source locator. [Installed Claude Code run records](tests/README.md)",
+  "install_extracted": "Download or clone this repository. Add the extracted folder as a marketplace and install the plugin. The two example prompts were verified in Claude Code 2.1.316 using an isolated local plugin load.",
+  "install_github": "Enter these commands at the Claude Code prompt to install both skills from this repository.",
+  "install_package": "For a client that accepts individual skills, zip one folder under `skills/` with the repository's LICENSE and NOTICE. Keep each `SKILL.md`, `scripts/`, and `references/` together. The commands require Python 3.9 or newer.",
+  "install_update": "Refresh the marketplace after downloading changes and rerun the quick start to check that the examples match the installed version.",
+  "skills": [
+    {
+      "path": "skills/investor-deck-outline/SKILL.md",
+      "name": "Investor deck outline",
+      "ask": "Build an investor pitch outline from these founder facts and sources.",
+      "output": "Ordered sections with cited facts, evidence gaps, and claims to review."
+    },
+    {
+      "path": "skills/pitch-claim-audit/SKILL.md",
+      "name": "Pitch claim audit",
+      "ask": "Check the evidence fields and forecast assumptions on these investor deck claims.",
+      "output": "A claim-by-claim audit of references, metric context, and forecast assumptions."
+    }
+  ],
+  "exports": [
+    {
+      "task": "Build a startup pitch deck outline",
+      "report": "Founder facts JSON",
+      "example": "examples/founder-facts.json"
+    },
+    {
+      "task": "Review traction and financial claims",
+      "report": "Draft claims JSON",
+      "example": "examples/pitch-claims.json"
+    }
+  ],
+  "export_note": "Give each fact or claim a stable ID and cite the exact supporting material. For figures, include the measurement unit and reporting period. Add the horizon and assumptions on forecast records.",
+  "csv_workflow": "Run the Python scripts on the JSON you supply. They read the named input and print the report to stdout. You can apply the changes in any slide editor.",
+  "connector_workflow": "In Claude or ChatGPT, install the official Oria connector and give it the reviewed outline and approved facts. Review the design before requesting editable PowerPoint export. To work within an existing deck, the PowerPoint desktop add-in can insert the redesign as a new editable slide after the original. [Oria connection FAQ](https://www.oria.one/docs/connect/faq)",
+  "connect_steps": "1. Install the official connector for your chat client or install the PowerPoint add-in. [Claude](https://www.oria.one/docs/connect/claude) · [ChatGPT](https://www.oria.one/docs/connect/chatgpt) · [PowerPoint](https://www.oria.one/docs/connect/powerpoint)\n2. Sign in with an eligible Oria account. Check the plan and token balance before requesting designs. [Billing and usage](https://www.oria.one/docs/billing/overview)\n3. Share the relevant text from your reviewed outline and evidence. Check the preview and request editable PowerPoint export through the connector.",
+  "trust": "The bundled scripts read the JSON input locally and make no network calls. The example venture and its source ledger are synthetic. Share material you are authorized to send when you use Oria's hosted workflow. Oria says Starter may retain presentation content for history and reuse. It documents different retention terms for Professional, Team, and Enterprise. [Oria data storage](https://www.oria.one/docs/security/data-storage)",
+  "limits": "The outline checks supplied fact types and source IDs. The audit checks the supplied claim category, source pointers, units, periods, and forecast assumptions. Confirm the wording, amount, and scope against the underlying material. Review the math and classify any disputed claim before including it in a pitch.\n\nThe Oria PowerPoint web add-in inserts the selected design as a picture. Use a supported Microsoft 365 desktop version to work with editable elements in PowerPoint. The separately installed Claude and ChatGPT connectors can export an editable PowerPoint file. [Oria connection FAQ](https://www.oria.one/docs/connect/faq)",
+  "faq": [
+    {
+      "question": "What goes into a seed pitch deck outline?",
+      "answer": "Include the company purpose, problem, solution, market, competition, business model, traction, team, financials, and ask as relevant to the round. Order them around the audience’s questions. [YC pitch deck guide](https://www.ycombinator.com/library/2u-how-to-build-your-seed-round-pitch-deck) · [Sequoia’s pitching guide](https://sequoiacap.com/article/writing-a-business-plan)"
+    },
+    {
+      "question": "How should I report traction in a pitch deck?",
+      "answer": "Use the exact measured result and its context. Record the unit, period, population, and source. For the example, four pilot depots scheduled 240 appointments in May 2026. [Venture notes](examples/venture-notes.md)"
+    },
+    {
+      "question": "How do I label financial projections?",
+      "answer": "Use a forecast record with the horizon, currency or unit, model locator, and main assumptions. The audit keeps observed claims and forecasts labelled on their own lines."
+    },
+    {
+      "question": "What does required metadata present mean?",
+      "answer": "The claim satisfies the script’s field and source-ID checks. Read the underlying source and verify the figure, denominator, timing, and exact wording before sharing it."
+    },
+    {
+      "question": "Can I turn the reviewed pitch outline into editable PowerPoint slides?",
+      "answer": "Use the official Oria connector in Claude or ChatGPT to review the design and request editable PowerPoint export, or use the Oria add-in on supported PowerPoint desktop builds. In PowerPoint for the web, the add-in inserts the selected design as a picture. [Oria connection FAQ](https://www.oria.one/docs/connect/faq)"
+    }
+  ],
+  "sponsor": "Use or share the skills under MIT, or open an issue with synthetic inputs if you find a problem. For hosted slide design and PowerPoint export, see [Oria](https://www.oria.one/).",
+  "contributing": "Include a small synthetic facts file or claims inventory with the observed and expected result. Run the [offline tests](tests/README.md) before opening a pull request.",
+  "official_related": true,
+  "related": [
+    {
+      "name": "Oria Consulting Slides Claude Skills",
+      "url": "https://github.com/ArsenOria/oria-consulting-slides-skills",
+      "why": "Review slide layout and action titles after a pitch deck takes shape."
+    },
+    {
+      "name": "Oria Claude Finance Skills",
+      "url": "https://github.com/andreworia/claude-finance-skills",
+      "why": "Find related finance workflows for building and checking the material behind a deck."
+    },
+    {
+      "name": "Oria PowerPoint Claude Skills",
+      "url": "https://github.com/andreworia/claude-powerpoint-skills",
+      "why": "Use broader deck storyline, chart selection, and slide review skills."
+    }
+  ],
+  "connection_url": "https://www.oria.one/resources/install-oria-in-claude-and-chatgpt"
+}

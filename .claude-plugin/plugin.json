@@ -1,0 +1,10 @@
+{
+  "name": "oria-pitch-deck",
+  "description": "Build investor pitch deck outlines and check evidence for draft claims.",
+  "version": "0.1.0",
+  "author": {
+    "name": "Oria (Oria One Inc.)"
+  },
+  "license": "MIT",
+  "repository": "https://github.com/ArsenOria/oria-pitch-deck-skills"
+}

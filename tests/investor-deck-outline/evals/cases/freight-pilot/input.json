@@ -1,0 +1,75 @@
+{
+  "company": "Synthetic Freight Scheduling Venture",
+  "sources": [
+    {
+      "id": "product-brief",
+      "locator": "Venture notes, Product"
+    },
+    {
+      "id": "interviews",
+      "locator": "Venture notes, Interviews"
+    },
+    {
+      "id": "pilot-ledger",
+      "locator": "Venture notes, Pilot ledger"
+    },
+    {
+      "id": "pricing-sketch",
+      "locator": "Venture notes, Pricing sketch"
+    }
+  ],
+  "facts": [
+    {
+      "id": "purpose-01",
+      "section": "purpose",
+      "basis": "observed",
+      "statement": "The venture builds appointment scheduling software for freight depots.",
+      "source_ids": [
+        "product-brief"
+      ]
+    },
+    {
+      "id": "problem-01",
+      "section": "problem",
+      "basis": "observed",
+      "statement": "Interviewed dispatchers used shared inboxes to move appointment slots.",
+      "source_ids": [
+        "interviews"
+      ]
+    },
+    {
+      "id": "solution-01",
+      "section": "solution",
+      "basis": "observed",
+      "statement": "The pilot shared a live appointment calendar with dispatchers.",
+      "source_ids": [
+        "product-brief"
+      ]
+    },
+    {
+      "id": "traction-01",
+      "section": "traction",
+      "basis": "observed",
+      "statement": "Four depots ran a pilot and scheduled 240 appointments in May 2026.",
+      "source_ids": [
+        "pilot-ledger"
+      ]
+    },
+    {
+      "id": "model-01",
+      "section": "business-model",
+      "basis": "assumption",
+      "statement": "A monthly fee per depot may be viable.",
+      "source_ids": [
+        "pricing-sketch"
+      ]
+    },
+    {
+      "id": "traction-02",
+      "section": "traction",
+      "basis": "observed",
+      "statement": "Dispatch teams claim they saved 30% of scheduling time.",
+      "source_ids": []
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "name": "oria-pitch-deck-skills",
+  "owner": {
+    "name": "Oria (Oria One Inc.)"
+  },
+  "plugins": [
+    {
+      "name": "oria-pitch-deck",
+      "source": "./",
+      "version": "0.1.0",
+      "description": "Build investor pitch deck outlines and check evidence for draft claims."
+    }
+  ]
+}

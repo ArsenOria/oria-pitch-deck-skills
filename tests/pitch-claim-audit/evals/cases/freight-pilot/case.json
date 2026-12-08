@@ -1,0 +1,7 @@
+{
+  "script": "skills/pitch-claim-audit/scripts/audit_claims.py",
+  "args": [
+    "input.json"
+  ],
+  "expected": "expected.md"
+}

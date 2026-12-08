@@ -1,0 +1,7 @@
+{
+  "script": "skills/investor-deck-outline/scripts/build_outline.py",
+  "args": [
+    "input.json"
+  ],
+  "expected": "expected.md"
+}

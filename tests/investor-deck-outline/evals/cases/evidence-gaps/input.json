@@ -1,0 +1,36 @@
+{
+  "company": "Synthetic Test Venture",
+  "sources": [
+    {
+      "id": "p",
+      "locator": "Pilot log, shift 2"
+    }
+  ],
+  "facts": [
+    {
+      "id": "t",
+      "section": "traction",
+      "basis": "observed",
+      "statement": "The pilot recorded 0 canceled shifts.",
+      "source_ids": [
+        "p"
+      ]
+    },
+    {
+      "id": "r",
+      "section": "financials",
+      "basis": "assumption",
+      "statement": "The gross margin scenario is 70%.",
+      "source_ids": []
+    },
+    {
+      "id": "m",
+      "section": "market",
+      "basis": "observed",
+      "statement": "The team estimated 80 potential sites.",
+      "source_ids": [
+        "market?"
+      ]
+    }
+  ]
+}

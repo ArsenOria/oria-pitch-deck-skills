@@ -1,0 +1,63 @@
+{
+  "company": "Synthetic Freight Scheduling Venture",
+  "sources": [
+    {
+      "id": "pilot-ledger",
+      "locator": "Venture notes, Pilot ledger"
+    },
+    {
+      "id": "scenario-model",
+      "locator": "Venture notes, Growth scenario"
+    }
+  ],
+  "claims": [
+    {
+      "id": "T01",
+      "slide": "Traction",
+      "basis": "observed",
+      "kind": "metric",
+      "statement": "Pilot depots scheduled 240 appointments.",
+      "unit": "appointments",
+      "period": "May 2026",
+      "source_ids": [
+        "pilot-ledger"
+      ]
+    },
+    {
+      "id": "T02",
+      "slide": "Traction",
+      "basis": "observed",
+      "kind": "metric",
+      "statement": "Scheduling time fell 30%.",
+      "unit": "% of scheduler time",
+      "source_ids": [
+        "timing-study"
+      ]
+    },
+    {
+      "id": "F01",
+      "slide": "Forecast",
+      "basis": "forecast",
+      "kind": "financial",
+      "statement": "Scenario reaches USD 12,000 in subscription revenue.",
+      "unit": "USD",
+      "period": "FY 2027",
+      "source_ids": [
+        "scenario-model"
+      ],
+      "assumptions": [
+        "10 paying depots",
+        "USD 100 per depot per month",
+        "12 paid months per depot"
+      ]
+    },
+    {
+      "id": "F02",
+      "slide": "Forecast",
+      "basis": "forecast",
+      "kind": "financial",
+      "statement": "The venture breaks even next year.",
+      "source_ids": []
+    }
+  ]
+}

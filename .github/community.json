@@ -1,0 +1,56 @@
+{
+  "project": "Oria - Pitch Deck Claude Skills",
+  "license": "MIT",
+  "year": 2026,
+  "holder": "Oria One Inc.",
+  "version": "0.1.0",
+  "release_date": "2026-12-08",
+  "release_summary": [
+    "Build investor pitch deck outlines from supplied founder facts and source locators.",
+    "Audit draft pitch claims for evidence references, metric context, and forecast assumptions.",
+    "Ship synthetic examples, 11 unit tests, four exact-output evals, and two installed Claude Code run records."
+  ],
+  "independent": false,
+  "sources": [
+    {
+      "name": "Oria",
+      "url": "https://www.oria.one/",
+      "role": "Published Oria branding and product identity."
+    },
+    {
+      "name": "Oria connection FAQ",
+      "url": "https://www.oria.one/docs/connect/faq",
+      "role": "PowerPoint desktop and web behavior, and editable exports from Claude and ChatGPT connectors."
+    },
+    {
+      "name": "Oria billing and usage",
+      "url": "https://www.oria.one/docs/billing/overview",
+      "role": "Plan and usage details for the separate product."
+    },
+    {
+      "name": "Oria support",
+      "url": "https://www.oria.one/docs/help/contact",
+      "role": "Published contact address for the maintainers."
+    },
+    {
+      "name": "YC Startup Library",
+      "url": "https://www.ycombinator.com/library/2u-how-to-build-your-seed-round-pitch-deck",
+      "role": "Investor pitch deck structure and traction presentation."
+    },
+    {
+      "name": "Sequoia Capital",
+      "url": "https://sequoiacap.com/article/writing-a-business-plan",
+      "role": "Investor presentation topics, including market and financials."
+    },
+    {
+      "name": "Claude Code plugin marketplaces",
+      "url": "https://code.claude.com/docs/en/plugins/create-marketplace",
+      "role": "Marketplace and plugin manifest format."
+    }
+  ],
+  "security": {
+    "mode": "email",
+    "address": "support@oria.one"
+  },
+  "python_unittest": true
+}

@@ -1,0 +1,47 @@
+{
+  "company": "Synthetic Test Venture",
+  "sources": [
+    {
+      "id": "invoice",
+      "locator": "Invoices, April"
+    },
+    {
+      "id": "model",
+      "locator": "Scenario B, annual model"
+    }
+  ],
+  "claims": [
+    {
+      "id": "zero",
+      "slide": "Financials",
+      "basis": "observed",
+      "kind": "financial",
+      "statement": "Billed USD 0.",
+      "period": "April 2026",
+      "unit": "USD",
+      "source_ids": [
+        "invoice"
+      ]
+    },
+    {
+      "id": "future",
+      "slide": "Forecast",
+      "basis": "forecast",
+      "kind": "financial",
+      "statement": "Revenue may reach USD 5,000.",
+      "period": "FY 2027",
+      "unit": "USD",
+      "source_ids": [
+        "model",
+        "unlisted-source"
+      ]
+    },
+    {
+      "id": "copy",
+      "slide": "Problem",
+      "basis": "observed",
+      "kind": "qualitative",
+      "statement": "Dispatchers make changes after booking."
+    }
+  ]
+}

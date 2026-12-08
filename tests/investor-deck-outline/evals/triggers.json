@@ -1,0 +1,13 @@
+{
+  "skill": "investor-deck-outline",
+  "should_trigger": [
+    "Outline the investor pitch from my founder notes with sources.",
+    "Build a startup pitch deck structure and list the evidence gaps.",
+    "Organize seed pitch facts by slide and keep assumptions separate."
+  ],
+  "should_not_trigger": [
+    "Check whether each of these slide claims cites a model and period.",
+    "Redesign the existing consulting slide from my layout notes.",
+    "Calculate market capture from this TAM, SAM and SOM input."
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "skill": "pitch-claim-audit",
+  "should_trigger": [
+    "Audit these traction claims for units and reporting period.",
+    "Check each financial projection in this pitch for a model and assumptions.",
+    "Flag unsupported claims in this draft investor deck."
+  ],
+  "should_not_trigger": [
+    "Build a pitch deck outline from these founder facts.",
+    "Check whether chart objects in this presentation will be off-slide after resizing.",
+    "Make a new corporate slide design from this design brief."
+  ]
+}
